@@ -1,6 +1,7 @@
 import React from "react";
-import Link from "next/link";
+// import Link from "next/link";
 import Image from "next/image";
+import { Button } from "@/components/ui/Button";
 
 const Hero: React.FC = () => {
   return (
@@ -27,19 +28,19 @@ const Hero: React.FC = () => {
             aria-label="Hero actions" 
             className="mt-8 flex flex-col justify-center gap-4 sm:flex-row md:justify-start"
           >
-            <Link
+            <Button
               href="/signup"
               className="rounded-md bg-green-900 px-6 py-3 font-medium text-white transition hover:bg-green-800"
             >
               Open Account
-            </Link>
+            </Button>
 
-            <Link
+            <Button
               href="/how-it-works"
               className="rounded-md border border-gray-300 px-6 py-3 font-medium transition hover:border-gray-500"
             >
               Learn How It Works
-            </Link>
+            </Button>
           </div>
 
           {/* KEY BENEFITS - Using clean list item styling to avoid screen-reader chatter */}
