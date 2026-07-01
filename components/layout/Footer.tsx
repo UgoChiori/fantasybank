@@ -40,7 +40,7 @@ const Footer: React.FC = () => {
                 <Link href="/branches">Branches</Link>
               </li>
               <li>
-                <Link href="/dashboard">Dashboard</Link>
+                <Link href="/ddashboard">Dashboard</Link>
               </li>
             </ul>
           </div>

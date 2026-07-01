@@ -14,6 +14,7 @@ const Navigation: React.FC = () => {
     { name: "Home", link: "/" },
     { name: "About", link: "/about" },
     { name: "Contact", link: "/support" },
+    { name: "Dashboard", link: "/ddashboard" },
   ];
 
   const authLinks: NavLink[] = [
